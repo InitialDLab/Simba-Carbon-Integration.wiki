@@ -1,1 +1,3 @@
-Welcome to the Simba-Carbon-Integration wiki!
+Welcome to the Simba-Carbon-Integration wiki! This is a collaberate project between [InitialDLab](http://datagroup.cs.utah.edu/initialdlab/) and Huawei, proposed to integrate functionalities from both [Simba](http://www.cs.utah.edu/~dongx/simba/) and [CarbonData](http://carbondata.apache.org/) so that they can work together as a unfied spatial-temporal analysis system. It is supposed to support efficient spatial analytics query on carbon formatted data and peristing Simba's index structure through CarbonData onto distributed file systems.
+
+For more details about our motivation and plan, please refer to [this page](https://github.com/InitialDLab/Simba-Carbon-Integration/wiki/Integration-Plan).
